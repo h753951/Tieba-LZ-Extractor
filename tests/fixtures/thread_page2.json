@@ -1,0 +1,51 @@
+{
+  "error_code": 0,
+  "error_msg": "",
+  "thread": {
+    "id": "999000111",
+    "title": "测试帖：图文顺序与只看楼主",
+    "author": {
+      "id": 100,
+      "name_show": "楼主大人"
+    },
+    "create_time": 1691118593,
+    "reply_num": 7,
+    "valid_post_num": 3
+  },
+  "forum": {
+    "id": 123,
+    "name": "测试吧"
+  },
+  "user_list": [
+    {"id": 100, "name_show": "楼主大人"},
+    {"id": 200, "name_show": "路人甲"}
+  ],
+  "post_list": [
+    {
+      "id": 1005,
+      "floor": 7,
+      "author_id": 100,
+      "time": 1691327592,
+      "content": [
+        {"type": 0, "text": "第七楼（第二页）。"},
+        {
+          "type": 3,
+          "origin_src": "https://tiebapic.baidu.com/forum/pic/item/d.jpg?tbpicau=test"
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "floor": 8,
+      "author_id": 200,
+      "time": 1691327600,
+      "content": [{"type": 0, "text": "第二页的路人回复。"}]
+    }
+  ],
+  "page": {
+    "current_page": 2,
+    "total_page": 2,
+    "has_more": 0,
+    "has_prev": 1
+  }
+}
